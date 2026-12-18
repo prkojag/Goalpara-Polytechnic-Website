@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "civil",
+    "route": "department-civil",
+    "code": "CE",
+    "name": "Civil Engineering",
+    "shortName": "Civil Engg.",
+    "establishedPlaceholder": "2017",
+    "intakePlaceholder": "60 Seats / Year",
+    "hodPlaceholder": "Pranab Kumar Ojah, M.Tech (Lecturer & HOD i/c)",
+    "hodEmail": "civil.polyglp@assam.gov.in",
+    "location": "Ground Floor, Main Academic Block A",
+    "image": "/src/assets/images/civil_eng_lab_1797532661977.jpg",
+    "imageAlt": "Students and faculty conducting materials testing and surveying exercises in the Civil Engineering laboratory",
+    "tagline": "3-Year Full-Time Diploma in Civil Engineering (AICTE Approved · SCTE Assam Curriculum)",
+    "overview": "Established in 2017 with an approved annual intake of 60 students under AICTE, New Delhi and affiliated with SCTE Assam, the Department of Civil Engineering trains diploma engineers equipped for Assam's infrastructural priorities—including flood mitigation, transport corridors, earthquake-resilient structures, and sustainable building systems. Classroom theory is paired with heavy testing laboratories and field surveying camps.",
+    "programmeOutcomes": [
+      "Apply fundamental principles of surveying, structural analysis, geotechnical testing, and construction technology to execute civil engineering works.",
+      "Design and execute sustainable, cost-effective, and disaster-resilient infrastructure tailored to flood hydrology, soft soil mechanics, and seismic standards.",
+      "Conduct laboratory quality control tests on concrete, highway aggregates, cement, and soil samples using standard IS testing apparatus.",
+      "Prepare structural and architectural drawings, quantity estimates, and project abstracts for public works careers (Assam PWD, Water Resources, PHED, RRB JE) or B.Tech lateral entry via JLEE."
+    ],
+    "labs": [
+      {
+        "id": "ce-lab-1",
+        "name": "Advanced Surveying Laboratory",
+        "roomCode": "Main Academic Block A · Ground Floor",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Electronic Total Stations, Digital Theodolites, Auto Levels, Prismatic Compasses, Plane Tables, and Metric Chains for topographical mapping.",
+        "inChargePlaceholder": "Pranab Kumar Ojah & Ashraful Islam"
+      },
+      {
+        "id": "ce-lab-2",
+        "name": "Concrete & Highway Testing Laboratory",
+        "roomCode": "Main Academic Block A · Ground Floor",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Compression Testing Machine (2000 kN), Los Angeles Abrasion Rig, Vicat Apparatus, Slump Cones, and Sieve Shakers.",
+        "inChargePlaceholder": "Pranab Kumar Ojah & Ashraful Islam"
+      },
+      {
+        "id": "ce-lab-3",
+        "name": "Geotechnical & Soil Mechanics Laboratory",
+        "roomCode": "Main Academic Block A · Ground Floor",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "Direct Shear Test Apparatus, Liquid & Plastic Limit devices, Core Cutters, and Standard Proctor Compaction testing rigs.",
+        "inChargePlaceholder": "Jyoti Prakash Gautam"
+      },
+      {
+        "id": "ce-lab-4",
+        "name": "Fluid Mechanics & Hydraulics Laboratory",
+        "roomCode": "Main Academic Block A · Ground Floor",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "Bernoulli Theorem Demonstration Rig, Venturimeter & Orificemeter calibration benches, and Pipe Friction apparatus.",
+        "inChargePlaceholder": "Arnabjyoti Sutradhar"
+      },
+      {
+        "id": "ce-lab-5",
+        "name": "Computer Aided Drafting (CAD) Center",
+        "roomCode": "Computing & CAD Wing",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Workstations equipped with licensed drafting software for structural modeling, AutoCAD civil drawings, and reinforcement detailing.",
+        "inChargePlaceholder": "Civil Engineering Faculty"
+      }
+    ],
+    "syllabus": [
+      {
+        "semester": "Semester I (24 Credits)",
+        "subjectCode": "SCTE-CE-SEM1",
+        "title": "Mathematics-I, Applied Physics-I, Applied Chemistry-I, Engineering Mechanics, Basic Workshop Practice-I, Communication in English-I",
+        "credits": "24 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 1st Semester Foundation Syllabus",
+          "fileType": "PDF",
+          "fileSize": "720 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester II (26 Credits)",
+        "subjectCode": "SCTE-CE-SEM2",
+        "title": "Mathematics-II, Applied Physics-II, Applied Chemistry-II, Engineering Graphics & CAD-I, Computer Application & Programming, Environmental Education",
+        "credits": "26 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 2nd Semester Syllabus & Scheme",
+          "fileType": "PDF",
+          "fileSize": "680 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester III (28 Credits)",
+        "subjectCode": "SCTE-CE-SEM3",
+        "title": "Strength of Materials, Surveying-I, Building Materials & Construction Technology, Fluid Mechanics, Civil Engineering Drawing-I, Surveying Field Lab-I",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE Revised 3rd Semester Civil Syllabus",
+          "fileType": "PDF",
+          "fileSize": "124 KB",
+          "accessibleTag": "SCTE Assam Official Circular",
+          "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+        }
+      },
+      {
+        "semester": "Semester IV (28 Credits)",
+        "subjectCode": "SCTE-CE-SEM4",
+        "title": "Advanced Surveying & Total Station, Soil Mechanics & Foundation Engineering, Hydraulics & Hydraulic Machines, Structural Analysis, Civil Engineering Drawing-II",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 4th Semester Civil Syllabus",
+          "fileType": "PDF",
+          "fileSize": "680 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester V (26 Credits)",
+        "subjectCode": "SCTE-CE-SEM5",
+        "title": "Design of Reinforced Concrete (RCC) Structures, Transportation Engineering-I (Highways), Water Resource & Irrigation Engineering, Estimating & Costing-I, Geotechnical Lab",
+        "credits": "26 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 5th Semester Civil Syllabus",
+          "fileType": "PDF",
+          "fileSize": "740 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester VI (28 Credits)",
+        "subjectCode": "SCTE-CE-SEM6",
+        "title": "Design of Steel Structures, Environmental Engineering & Public Health, Construction Management & Accounts, Estimating & Costing-II, Survey Camp Fieldwork, Major Capstone Project",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 6th Semester Civil Syllabus",
+          "fileType": "PDF",
+          "fileSize": "890 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "SCTE Revised 3rd Semester Syllabus (Civil, Electrical & Mechanical)",
+        "fileType": "PDF",
+        "fileSize": "124 KB",
+        "accessibleTag": "Official SCTE Assam Document",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+      },
+      {
+        "label": "Working Day List, Master Class Routine and Academic Calendar",
+        "fileType": "PDF",
+        "fileSize": "210 KB",
+        "accessibleTag": "Official SCTE Assam Routine",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/Working-Days-Calendar-SCTE.pdf"
+      },
+      {
+        "label": "Complete 6-Semester Civil Engineering Curriculum Portal",
+        "fileType": "PDF",
+        "fileSize": "1.1 MB",
+        "accessibleTag": "SCTE Assam Portal Reference",
+        "url": "https://goalparapolytechnic.com/departments/civil/"
+      }
+    ]
+  },
+  {
+    "slug": "mechanical",
+    "route": "department-mechanical",
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "shortName": "Mechanical Engg.",
+    "establishedPlaceholder": "2017",
+    "intakePlaceholder": "60 Seats / Year",
+    "hodPlaceholder": "Tapash Kumar Ghosh, M.E (Selection Grade Lecturer & HOD i/c)",
+    "hodEmail": "mechanical.polyglp@assam.gov.in",
+    "location": "First Floor, Main Academic Block & Central Workshop Bay",
+    "image": "/src/assets/images/mechanical_workshop_1797532665209.jpg",
+    "imageAlt": "Mechanical engineering workshop with metal lathes, milling machines, and safety floor markings",
+    "tagline": "3-Year Full-Time Diploma in Mechanical Engineering (AICTE Approved · SCTE Assam Curriculum)",
+    "overview": "Established in 2017 with an approved intake of 60 seats, the Department of Mechanical Engineering produces skilled diploma engineers capable of driving industrial fabrication, thermal power plants, manufacturing tooling, CAD/CAM design, and automotive maintenance. Extensive shop-floor training in the Central Workshop ensures graduates are hands-on technicians ready for PSU and industrial roles.",
+    "programmeOutcomes": [
+      "Operate conventional machine tools, heavy-duty centre lathes, shaping/drilling machines, welding bays, and precision metrology instruments safely.",
+      "Read and produce multi-view engineering production drawings and CAD/CAM assemblies.",
+      "Inspect thermal engines, Pelton/Francis turbines, fluid power rigs, and refrigeration/air-conditioning systems.",
+      "Secure careers in PSUs and core industries (APDCL, Oil India, ONGC, Indian Railways, Army EME), NATS apprenticeships, or B.Tech lateral entry via JLEE."
+    ],
+    "labs": [
+      {
+        "id": "me-lab-1",
+        "name": "Thermal Engineering & IC Engines Lab",
+        "roomCode": "Mechanical Engineering Block",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "4-Stroke Petrol & Diesel engine test rigs with rope brake dynamometers, Steam Boiler cut-section models, and Bomb Calorimeter.",
+        "inChargePlaceholder": "Tapash Kumar Ghosh"
+      },
+      {
+        "id": "me-lab-2",
+        "name": "Strength of Materials & Material Testing Lab",
+        "roomCode": "Mechanical Engineering Block",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Universal Testing Machine (UTM 40-Tonne), Charpy & Izod Impact Testers, and Rockwell/Brinell Hardness Testers.",
+        "inChargePlaceholder": "A. Kundu"
+      },
+      {
+        "id": "me-lab-3",
+        "name": "Fluid Power & Hydraulic Machinery Lab",
+        "roomCode": "Mechanical Engineering Block",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "Pelton Wheel Turbine test rig, Francis Turbine setup, and multi-stage Centrifugal Pump test station.",
+        "inChargePlaceholder": "A. Kundu"
+      },
+      {
+        "id": "me-lab-4",
+        "name": "Machine Tool & Lathe Operations Bay",
+        "roomCode": "Central Workshop Complex",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Heavy-duty Centre Lathes, Shaping Machines, Radial Drilling Machines, and Power Hacksaws.",
+        "inChargePlaceholder": "Mohanjit Sonowal"
+      },
+      {
+        "id": "me-lab-5",
+        "name": "Advanced Welding & Fabrication Bay",
+        "roomCode": "Central Workshop Complex",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "AC/DC Electric Arc welding rigs, Oxy-Acetylene gas cutting kits, and spot welding stations.",
+        "inChargePlaceholder": "Ashish Murah"
+      }
+    ],
+    "syllabus": [
+      {
+        "semester": "Semester I & II (50 Credits)",
+        "subjectCode": "SCTE-ME-SEM1-2",
+        "title": "Universal Science & Humanities Foundation: Applied Sciences, Mathematics I & II, Engineering Graphics & CAD, Basic Workshop Practice",
+        "credits": "50 SCTE Credits",
+        "attachment": {
+          "label": "1st & 2nd Sem Foundation Syllabus",
+          "fileType": "PDF",
+          "fileSize": "720 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester III (28 Credits)",
+        "subjectCode": "SCTE-ME-SEM3",
+        "title": "Manufacturing Processes-I, Strength of Materials, Thermal Engineering-I, Fluid Mechanics, Machine Drawing-I, Mechanical Workshop Practice-I",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE Revised 3rd Semester Mechanical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "124 KB",
+          "accessibleTag": "SCTE Assam Official Circular",
+          "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+        }
+      },
+      {
+        "semester": "Semester IV (28 Credits)",
+        "subjectCode": "SCTE-ME-SEM4",
+        "title": "Theory of Machines, Thermal Engineering-II (IC Engines), Fluid Power & Hydraulic Machines, Material Science & Metallurgy, Manufacturing Technology-II",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 4th Semester Mechanical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "790 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester V (26 Credits)",
+        "subjectCode": "SCTE-ME-SEM5",
+        "title": "Machine Elements Design, Metrology & Quality Control, Industrial Engineering & Management, Power Plant Engineering, CAD/CAM Laboratory",
+        "credits": "26 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 5th Semester Mechanical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "810 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester VI (28 Credits)",
+        "subjectCode": "SCTE-ME-SEM6",
+        "title": "Automobile Engineering, Refrigeration & Air Conditioning (RAC), Advanced Production Technology, Industrial Safety & Maintenance, Major Fabrication Capstone Project",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 6th Semester Mechanical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "850 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "SCTE Revised 3rd Semester Syllabus (Civil, Electrical & Mechanical)",
+        "fileType": "PDF",
+        "fileSize": "124 KB",
+        "accessibleTag": "Official SCTE Assam Document",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+      },
+      {
+        "label": "Working Day List, Master Class Routine and Academic Calendar",
+        "fileType": "PDF",
+        "fileSize": "210 KB",
+        "accessibleTag": "Official SCTE Assam Routine",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/Working-Days-Calendar-SCTE.pdf"
+      },
+      {
+        "label": "Mechanical Engineering & Central Workshop Portal",
+        "fileType": "PDF",
+        "fileSize": "950 KB",
+        "accessibleTag": "Department Reference",
+        "url": "https://goalparapolytechnic.com/departments/mechanical/"
+      }
+    ]
+  },
+  {
+    "slug": "electrical",
+    "route": "department-electrical",
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "shortName": "Electrical Engg.",
+    "establishedPlaceholder": "2017",
+    "intakePlaceholder": "60 Seats / Year",
+    "hodPlaceholder": "Mridupaban Talukdar, B.E. (Lecturer & HOD i/c)",
+    "hodEmail": "electrical.polyglp@assam.gov.in",
+    "location": "Second Floor, Main Academic Block A",
+    "image": "/src/assets/images/electrical_eng_lab_1797532663027.jpg",
+    "imageAlt": "Electrical engineering machines and power systems laboratory with test benches and control panels",
+    "tagline": "3-Year Full-Time Diploma in Electrical Engineering (AICTE Approved · SCTE Assam Curriculum)",
+    "overview": "Commencing operations in 2017 with an approved annual intake of 60 seats under AICTE approval, the Department of Electrical Engineering trains diploma technicians in power generation, transmission and distribution systems, AC/DC rotating machine operations, switchgear relay protection, industrial wiring, power electronics, and microcontrollers.",
+    "programmeOutcomes": [
+      "Apply electrical principles to operate, test, maintain, and troubleshoot AC/DC motors, generators, transformers, and distribution networks.",
+      "Practice electrical safety, grid code compliance, earthing, and energy audit standards in utility and industrial environments.",
+      "Interpret power system IDMT protection relays, PLC automation ladders, and electronic instrumentation.",
+      "Secure careers in state and central power corporations (APDCL, AEGCL, APGCL, NHPC, PGCIL, RRB JE) or advance to B.Tech via JLEE."
+    ],
+    "labs": [
+      {
+        "id": "ee-lab-1",
+        "name": "AC & DC Electrical Machines Laboratory",
+        "roomCode": "Main Academic Block A · Electrical Wing",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "DC Shunt/Series Motors with brake drum loading, 3-Phase Induction Motors, Synchronous Motor-Alternator sets, and Transformers.",
+        "inChargePlaceholder": "Mridupaban Talukdar & Chaya Kumar Sonowal"
+      },
+      {
+        "id": "ee-lab-2",
+        "name": "Measurements & Instrumentation Laboratory",
+        "roomCode": "Main Academic Block A · Electrical Wing",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "Kelvin Double Bridge, Wheatstone Bridge, LCR Meters, and Single/Three-phase Energy Meter calibration stations.",
+        "inChargePlaceholder": "Bikash Handique"
+      },
+      {
+        "id": "ee-lab-3",
+        "name": "Power Electronics & Microcontrollers Laboratory",
+        "roomCode": "Main Academic Block A · Second Floor",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "SCR/MOSFET triggering test benches, single-phase Inverter/Converter modules, and 8085 Microprocessor development kits.",
+        "inChargePlaceholder": "Gitartha Darshan Das"
+      },
+      {
+        "id": "ee-lab-4",
+        "name": "Switchgear & Relay Protection Laboratory",
+        "roomCode": "Main Academic Block A · Second Floor",
+        "capacityPlaceholder": "25 Students / Batch",
+        "equipmentSummary": "Overcurrent and Earth Fault IDMT Relay testing panels, differential protection simulators, and Buchholz relay models.",
+        "inChargePlaceholder": "Bikash Handique"
+      },
+      {
+        "id": "ee-lab-5",
+        "name": "Basic Electrical Engineering & Wiring Workshop",
+        "roomCode": "Main Academic Block A · Electrical Bay",
+        "capacityPlaceholder": "30 Students / Batch",
+        "equipmentSummary": "Conduit wiring stations, earth resistance testing rigs, and stator winding demonstrators.",
+        "inChargePlaceholder": "Chaya Kumar Sonowal"
+      }
+    ],
+    "syllabus": [
+      {
+        "semester": "Semester I & II (50 Credits)",
+        "subjectCode": "SCTE-EE-SEM1-2",
+        "title": "Universal Science & Humanities Foundation: Applied Sciences, Mathematics I & II, Engineering Graphics, Basic Workshop Practice",
+        "credits": "50 SCTE Credits",
+        "attachment": {
+          "label": "1st & 2nd Sem Foundation Syllabus",
+          "fileType": "PDF",
+          "fileSize": "720 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester III (28 Credits)",
+        "subjectCode": "SCTE-EE-SEM3",
+        "title": "Circuit Theory & Network Analysis, Electrical Measurements & Instrumentation, Electrical Machines-I (DC Machines & Transformers), Electronics Devices & Circuits, Electrical Workshop",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE Revised 3rd Semester Electrical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "124 KB",
+          "accessibleTag": "SCTE Assam Official Circular",
+          "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+        }
+      },
+      {
+        "semester": "Semester IV (28 Credits)",
+        "subjectCode": "SCTE-EE-SEM4",
+        "title": "Electrical Machines-II (Induction Motors & Alternators), Power Systems-I (Generation & Transmission), Digital Electronics & Logic Design, Control Systems, Simulation Lab",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 4th Semester Electrical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "795 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester V (26 Credits)",
+        "subjectCode": "SCTE-EE-SEM5",
+        "title": "Power Systems-II (Switchgear & Relay Protection), Power Electronics & Industrial Drives, Microprocessors & Microcontrollers, Energy Management & Energy Audit, Machines Lab",
+        "credits": "26 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 5th Semester Electrical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "820 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      },
+      {
+        "semester": "Semester VI (28 Credits)",
+        "subjectCode": "SCTE-EE-SEM6",
+        "title": "Utilization of Electrical Energy, Electrical Installation Estimation & Maintenance, Industrial Automation & PLC, Power Plant Practices, Major Project & Viva-voce",
+        "credits": "28 SCTE Credits",
+        "attachment": {
+          "label": "SCTE 6th Semester Electrical Syllabus",
+          "fileType": "PDF",
+          "fileSize": "840 KB",
+          "accessibleTag": "SCTE Assam Curriculum",
+          "url": "https://goalparapolytechnic.com/syllabi/"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "SCTE Revised 3rd Semester Syllabus (Civil, Electrical & Mechanical)",
+        "fileType": "PDF",
+        "fileSize": "124 KB",
+        "accessibleTag": "Official SCTE Assam Document",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/SCTE-Engineering-Syllabus-Sem3.pdf"
+      },
+      {
+        "label": "Notice Inviting Quotation (NIQ) for Electrical Lab Materials (2026–2027)",
+        "fileType": "PDF",
+        "fileSize": "196 KB",
+        "accessibleTag": "Official Institute NIQ PDF",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/12/Notice-Inviting-Quotation.pdf"
+      },
+      {
+        "label": "Working Day List, Master Class Routine and Academic Calendar",
+        "fileType": "PDF",
+        "fileSize": "210 KB",
+        "accessibleTag": "Official SCTE Assam Routine",
+        "url": "https://goalparapolytechnic.com/wp-content/uploads/2026/10/Working-Days-Calendar-SCTE.pdf"
+      }
+    ]
+  }
+]

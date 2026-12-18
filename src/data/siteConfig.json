@@ -1,0 +1,97 @@
+{
+  "institutionName": "Goalpara Polytechnic",
+  "locationShort": "East Goalpara, Assam – 783121",
+  "affiliationLine": "Government of Assam · Directorate of Technical Education · AICTE PID: 1-3512808031 · SCTE Code: 025",
+  "ownershipStatement": "© 2026 Goalpara Polytechnic, Directorate of Technical Education, Higher Education Department, Government of Assam. All Rights Reserved.",
+  "lastUpdated": "2026-12-15",
+  "heroImage": "/src/assets/images/goalpara_campus_clean_1797534983024.jpg",
+  "heroImageAlt": "Main Academic and Administrative Building of Goalpara Polytechnic, Mornai Road, East Goalpara, Assam – 783121",
+  "heroSlides": [
+    {
+      "id": "slide-campus-main",
+      "image": "/src/assets/images/goalpara_campus_clean_1797534983024.jpg",
+      "alt": "Main Academic and Administrative Building of Goalpara Polytechnic, Mornai Road, East Goalpara, Assam – 783121",
+      "caption": "Main Academic & Administrative Building · Mornai Road, Beltola Chariali, East Goalpara – 783121",
+      "dateLabel": "Campus View"
+    },
+    {
+      "id": "slide-iste-inauguration",
+      "image": "/assets/aistudio/WhatsApp_Image_2026-12-17_at_2.09.23_PM_7914353c.jpeg",
+      "alt": "Inauguration Ceremony of ISTE Student Chapter at Goalpara Polytechnic with Chief Guest Superintending Engineer PWD, faculty, and students",
+      "caption": "Inauguration Ceremony of ISTE Student Chapter, Goalpara Polytechnic",
+      "dateLabel": "17-Dec-2026"
+    },
+    {
+      "id": "slide-startup-india",
+      "image": "/assets/aistudio/WhatsApp_Image_2026-12-17_at_2.10.37_PM_21d6e119.jpeg",
+      "alt": "Seminar on Start-up India: Innovation, Entrepreneurship and Government Initiatives organized by IIC Goalpara Polytechnic in collaboration with DICC Goalpara",
+      "caption": "Seminar on Start-up India: Innovation & Entrepreneurship · IIC & DICC Goalpara",
+      "dateLabel": "17-Dec-2026"
+    },
+    {
+      "id": "slide-campus-ground",
+      "image": "/assets/parent/campus-building.webp",
+      "alt": "Academic complex and green campus grounds of Goalpara Polytechnic at East Goalpara",
+      "caption": "30-Bigha (9.17-Acre) Green Campus Grounds · P.O. Baladmari, East Goalpara",
+      "dateLabel": "Campus View"
+    },
+    {
+      "id": "slide-env-day",
+      "image": "/assets/parent/env-day-plantation.webp",
+      "alt": "Principal Mr. Ananta Kumar Nath, faculty, and students planting saplings during World Environment Day",
+      "caption": "World Environment Day Plantation Drive · Swachhata & Eco-Cell Initiative",
+      "dateLabel": "05-Jun-2025"
+    }
+  ],
+  "principalMessage": {
+    "namePlaceholder": "Mr. Ananta Kumar Nath, M.E (Mech), M.I.E (India)",
+    "designation": "Principal (i/c), Goalpara Polytechnic",
+    "quote": "Technical education is the foundation of regional industrial transformation. At Goalpara Polytechnic, we are dedicated to transforming raw secondary school talent into disciplined, hands-on diploma engineers capable of leading infrastructure and utility projects across Assam and the nation.",
+    "body": "Established on 1st August 2017 by the Government of Assam under the Centrally Funded Scheme (Package No. POLY-14) and approved by AICTE, New Delhi, Goalpara Polytechnic spans a 30-Bigha (9.17-Acre) green campus in East Goalpara. Across Civil, Mechanical, and Electrical Engineering, our Outcome-Based Education combines classroom theory with ₹3.59 Crore workshop and laboratory facilities, mandatory 4-week industrial internships, NATS apprenticeships, and JLEE lateral entry pathways to B.Tech programmes.",
+    "photoUrl": "/assets/parent/principal.webp",
+    "photoPlaceholderLabel": "Mr. Ananta Kumar Nath, Principal, Goalpara Polytechnic"
+  },
+  "keyMetrics": [
+    {
+      "id": "campus",
+      "label": "Total Campus Land",
+      "value": "30 Bighas",
+      "context": "9.17 Acres at Mornai Road, East Goalpara (Package No. POLY-14 · ₹12.30 Cr Phase-1 Outlay)"
+    },
+    {
+      "id": "intake",
+      "label": "Annual Seats Intake",
+      "value": "180 Seats",
+      "context": "60 seats each in Civil, Mechanical & Electrical Engineering (plus 5% AICTE TFW seats)"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty & Technical Staff",
+      "value": "31 Personnel",
+      "context": "18 Lecturers (Engg. & S&H), 9 Technical/Workshop Staff & 4 Administrative Staff"
+    },
+    {
+      "id": "established",
+      "label": "Established & Codes",
+      "value": "Estd. 2017",
+      "context": "AICTE PID: 1-3512808031 · SCTE Assam Centre Code: 025 · ₹3,000/yr Govt. Tuition Fee"
+    }
+  ],
+  "contact": {
+    "address": "Goalpara Polytechnic, Mornai Road, Beltola Chariali (Opposite D.N. Singha Stadium), P.O. Baladmari, East Goalpara, Assam – 783121",
+    "phone": "03663-241224 / +91-9435122373 (Principal) · Anti-Ragging Helpline: 1800-180-5522",
+    "email": "goalparapolytechnic@gmail.com",
+    "officeHours": "Monday – Saturday: 10:00 AM – 04:30 PM (Student Window: 10:30 AM – 02:30 PM; closed 2nd & 4th Saturdays & Govt. Holidays)",
+    "coordinatesPlaceholder": "Mornai Road, Beltola Chariali (Opp. D.N. Singha Stadium), East Goalpara – 783121",
+    "webInformationManager": "Mr. Pranab Kumar Ojah, HOD (i/c) Civil & SPIO (rti.polyglp@assam.gov.in)"
+  },
+  "quickLinks": [
+    { "id": "admission", "title": "Admission", "subtitle": "Assam PAT / 180 Seats & TFW", "route": "admissions" },
+    { "id": "results", "title": "Results & Exams", "subtitle": "SCTE Code 025 · 70:30 Scheme", "route": "student-services" },
+    { "id": "syllabus", "title": "Syllabus", "subtitle": "6-Sem SCTE Curriculum", "route": "department-civil" },
+    { "id": "notices", "title": "Notices", "subtitle": "Circulars & NIQ Tenders", "route": "notices" },
+    { "id": "timetable", "title": "Calendar", "subtitle": "2026–27 Holidays & Exams", "route": "calendar" },
+    { "id": "fee-payment", "title": "Fee & Hostel", "subtitle": "₹3,000/Yr Tuition & Insurance", "route": "student-services" },
+    { "id": "scholarships", "title": "NATS & T&P", "subtitle": "NSP, Pragati, JLEE & NATS", "route": "student-services" }
+  ]
+}

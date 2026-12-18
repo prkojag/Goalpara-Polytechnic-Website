@@ -1,0 +1,170 @@
+{
+  "rationale": {
+    "colors": [
+      {
+        "token": "Primary Government Blue (#1E3A8A / #1D4ED8)",
+        "usage": "Primary institutional identity, navigation anchors, active tabs, and primary CTAs (10% accent budget).",
+        "wcagNote": "Meets >= 7.0:1 contrast with crisp white text (#FFFFFF) for AAA legibility."
+      },
+      {
+        "token": "Neutral Off-White Canvas (#F8FAFC / #FFFFFF)",
+        "usage": "Dominant background field (60% budget) reducing glare on low-cost mobile displays.",
+        "wcagNote": "Pairs with #0F172A body copy for 16.5:1 contrast ratio."
+      },
+      {
+        "token": "Cool Slate Surfaces (#F1F5F9 / #334155 / #475569)",
+        "usage": "Structural card headers, 1px hairline borders (#E2E8F0), and secondary metadata (30% structural budget).",
+        "wcagNote": "#475569 on #FFFFFF provides 7.5:1 contrast; zero hue-only status signaling."
+      },
+      {
+        "token": "High-Contrast Dark Mode (#0B1120 & #FACC15 Focus)",
+        "usage": "Activated via top accessibility toggle for users with low vision or photophobia.",
+        "wcagNote": "Yellow (#FACC15) keyboard focus ring on dark canvas exceeds 12:1 contrast."
+      }
+    ],
+    "typography": "Display headings use Plus Jakarta Sans (600/700) with balanced wrapping. Body copy uses Public Sans paired with Google Noto Sans, Noto Sans Bengali (for Assamese script), and Noto Sans Devanagari (for Hindi) so every script renders cleanly without tofu boxes. IBM Plex Mono with tabular-nums aligns dates, file sizes, and metrics.",
+    "layout": "Mobile-first responsive grid capped at a 1200px container. Sticky header height on mobile stays compact (<=15% viewport height) via a collapsible drawer. Zero pill-badge clutter on static metadata, single-level card elevation, and strict respect for prefers-reduced-motion."
+  },
+  "checklist": [
+    {
+      "id": "CHK-01",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 2.4.1 / GIGW 3.0",
+      "requirement": "Skip to Main Content link as first keyboard focus target",
+      "status": "implemented",
+      "implementationNote": "Implemented at top of DOM; jumps directly to #main-content and focuses it."
+    },
+    {
+      "id": "CHK-02",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 1.4.4 / GIGW 3.0",
+      "requirement": "Text resize controls (A- / A / A+) up to 200% zoom without horizontal scroll",
+      "status": "implemented",
+      "implementationNote": "Interactive utility toolbar scales root --font-scale persistently in localStorage."
+    },
+    {
+      "id": "CHK-03",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 1.4.3 / 1.4.6",
+      "requirement": "Minimum 4.5:1 colour contrast + High-Contrast mode toggle",
+      "status": "implemented",
+      "implementationNote": "Standard theme exceeds 7:1 on body prose; High-Contrast toggle switches to dark/high-contrast theme."
+    },
+    {
+      "id": "CHK-04",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 2.1.1 & 2.4.7",
+      "requirement": "Full keyboard navigation, visible focus outlines, and ARIA tab/accordion/lightbox patterns",
+      "status": "implemented",
+      "implementationNote": "Custom 3px focus-visible rings, Escape-key modal traps, and ARIA tablist/tabpanel roles."
+    },
+    {
+      "id": "CHK-05",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 2.2.2",
+      "requirement": "Pause/Play control on scrolling notices ticker & prefers-reduced-motion",
+      "status": "implemented",
+      "implementationNote": "Dedicated Pause/Resume button pauses ticker CSS animation; reduced-motion disables auto-scroll."
+    },
+    {
+      "id": "CHK-06",
+      "pillar": "GIGW 3.0 Quality",
+      "guidelineRef": "GIGW 3.0 §3.1–3.8",
+      "requirement": "Mandatory policies (Terms, Privacy, Copyright, Hyperlinking, Accessibility, Sitemap, Help, Screen Reader Access)",
+      "status": "implemented",
+      "implementationNote": "All 8 dedicated policy & utility pages linked from footer and reachable within 2 clicks."
+    },
+    {
+      "id": "CHK-07",
+      "pillar": "GIGW 3.0 Quality",
+      "guidelineRef": "GIGW 3.0 Ownership",
+      "requirement": "Clear ownership statement and Last Updated date in footer",
+      "status": "implemented",
+      "implementationNote": "Rendered globally in the site footer driven by siteConfig.json with SPIO Pranab Kumar Ojah."
+    },
+    {
+      "id": "CHK-08",
+      "pillar": "GIGW 3.0 Quality",
+      "guidelineRef": "GIGW 3.0 Documents",
+      "requirement": "PDF attachments display file type, size, and accessible format indicator",
+      "status": "implemented",
+      "implementationNote": "Every notice, syllabus, tender, and download item displays e.g. 'PDF · 128 KB · Official Signed NIQ PDF' with direct official URL."
+    },
+    {
+      "id": "CHK-09",
+      "pillar": "Multilingual & Mobile",
+      "guidelineRef": "GIGW Language & Unicode",
+      "requirement": "Trilingual navigation switcher (English, Assamese, Hindi) with Unicode fonts",
+      "status": "implemented",
+      "implementationNote": "Noto Sans Bengali and Noto Sans Devanagari loaded; nav & utility controls translate live."
+    },
+    {
+      "id": "CHK-10",
+      "pillar": "Statutory & Security",
+      "guidelineRef": "AICTE / SCTE / RTI / ICC",
+      "requirement": "Populate verified AICTE PID (1-3512808031), SPIO/FAA names, ICC, SC/ST/OBC & Anti-Ragging Squad contacts",
+      "status": "implemented",
+      "implementationNote": "Synced with official Goalpara Polytechnic portal (goalparapolytechnic.com) records across Disclosures, Faculty (31 personnel), and Notices."
+    },
+    {
+      "id": "CHK-11",
+      "pillar": "Statutory & Security",
+      "guidelineRef": "GIGW Security & Forms",
+      "requirement": "Deploy over HTTPS (NIC/S3WaaS), connect Contact/Feedback form to server-side mail/CAPTCHA & STQC audit",
+      "status": "college-input",
+      "implementationNote": "Client-side validation and accessible math CAPTCHA are active; server-side endpoint and SSL cert occur at NIC/S3WaaS hosting."
+    },
+    {
+      "id": "CHK-12",
+      "pillar": "WCAG 2.1 AA Accessibility",
+      "guidelineRef": "WCAG 1.1.1 & PDF/UA",
+      "requirement": "Ensure uploaded official PDFs (notices, syllabi, tenders) are tagged/OCR-searchable before publishing",
+      "status": "college-input",
+      "implementationNote": "Export signed circulars directly from word processors with PDF/UA heading tags rather than scanned images."
+    }
+  ],
+  "placeholders": [
+    {
+      "id": "SYNC-01",
+      "area": "Branding & Header",
+      "item": "Official Goalpara Polytechnic Emblem & Principal Portrait",
+      "currentMarker": "Verified (Logo PNG & principal.webp)",
+      "requiredFromCollege": "Synced with official institute emblem and portrait of Principal Mr. Ananta Kumar Nath."
+    },
+    {
+      "id": "SYNC-02",
+      "area": "Institutional Snapshot",
+      "item": "Land Area, Intake, Staff & Establishment Codes",
+      "currentMarker": "Verified (30 Bighas, 180 Seats, 31 Staff, Estd. 2017)",
+      "requiredFromCollege": "Matches Package No. POLY-14, ₹12.30 Cr outlay, AICTE PID 1-3512808031, SCTE Code 025."
+    },
+    {
+      "id": "SYNC-03",
+      "area": "Departments & Faculty",
+      "item": "31 Personnel Roster & 3 Engineering Branches",
+      "currentMarker": "Verified (CE, ME, EE, S&H, Workshop, Office)",
+      "requiredFromCollege": "Includes all HODs, 10 S&H lecturers, 5 workshop staff, 4 administrative staff, and 5 labs per branch."
+    },
+    {
+      "id": "SYNC-04",
+      "area": "Notices, Tenders & Calendar",
+      "item": "2026–2027 Circulars, NIQs & 20 Academic Dates",
+      "currentMarker": "Verified (9 Notices, 3 NIQs, 20 Calendar Entries)",
+      "requiredFromCollege": "Linked to live goalparapolytechnic.com circulars and PDFs (including NIQ Chairs 128 KB & Electrical Lab 196 KB)."
+    },
+    {
+      "id": "SYNC-05",
+      "area": "Statutory Disclosures",
+      "item": "RTI SPIO/FAA, ICC PoSH, Anti-Ragging, SGRC & SC/ST/OBC Cells",
+      "currentMarker": "Verified (All Official Officers & Orders)",
+      "requiredFromCollege": "Keep officer assignments updated whenever DTE Assam transfer/posting orders are issued."
+    },
+    {
+      "id": "SYNC-06",
+      "area": "Hosting & Mail Relay",
+      "item": "Server-side Contact Form & Tagged PDF Mirroring",
+      "currentMarker": "Pending NIC / S3WaaS Production Deployment",
+      "requiredFromCollege": "Bind the Enquiry & Feedback form to the institute mail relay over HTTPS and complete STQC GIGW 3.0 audit."
+    }
+  ]
+}

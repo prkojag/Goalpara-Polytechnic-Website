@@ -1,0 +1,162 @@
+[
+  {
+    "id": "CAL-01",
+    "month": "December 2026",
+    "dateRange": "02 Dec 2026",
+    "title": "Asom Divas (Sukapha Divas)",
+    "category": "Holiday",
+    "details": "State Gazetted Holiday observed across all Assam Government technical institutions."
+  },
+  {
+    "id": "CAL-02",
+    "month": "December 2026",
+    "dateRange": "07 Dec – 22 Dec 2026",
+    "title": "SCTE Odd Semester Theory Examinations",
+    "category": "Examination",
+    "details": "End-semester written examinations for 1st, 3rd, and 5th Semester Diploma students (SCTE Centre Code: 025)."
+  },
+  {
+    "id": "CAL-03",
+    "month": "December 2026",
+    "dateRange": "25 Dec 2026",
+    "title": "Christmas Day",
+    "category": "Holiday",
+    "details": "Gazetted Public Holiday. Institute remains closed."
+  },
+  {
+    "id": "CAL-04",
+    "month": "Dec 2026 – Jan 2027",
+    "dateRange": "26 Dec 2026 – 10 Jan 2027",
+    "title": "Winter Academic Recess & Vacation",
+    "category": "Institutional",
+    "details": "Scheduled winter academic recess following SCTE Odd Semester evaluations. Administrative office remains open on working days."
+  },
+  {
+    "id": "CAL-05",
+    "month": "January 2027",
+    "dateRange": "14 Jan – 15 Jan 2027",
+    "title": "Magh Bihu & Tusu Puja",
+    "category": "Holiday",
+    "details": "Assam State Gazetted Holidays for Uruka, Magh Bihu, and Tusu Puja."
+  },
+  {
+    "id": "CAL-06",
+    "month": "January 2027",
+    "dateRange": "23 Jan 2027",
+    "title": "Netaji Subhas Chandra Bose Jayanti",
+    "category": "Institutional",
+    "details": "Institutional commemorative observance."
+  },
+  {
+    "id": "CAL-07",
+    "month": "January 2027",
+    "dateRange": "26 Jan 2027",
+    "title": "Republic Day Flag Hoisting",
+    "category": "Holiday",
+    "details": "National Gazetted Holiday. Ceremonial flag hoisting at 8:30 AM at the Campus Central Ground."
+  },
+  {
+    "id": "CAL-08",
+    "month": "January 2027",
+    "dateRange": "27 Jan 2027",
+    "title": "Commencement of Even Semester Classes (2nd, 4th & 6th Sem)",
+    "category": "Academic",
+    "details": "Regular theory and laboratory classes begin for all engineering branches across Civil, Mechanical, and Electrical."
+  },
+  {
+    "id": "CAL-09",
+    "month": "February 2027",
+    "dateRange": "11 Feb 2027",
+    "title": "Saraswati Puja (Vasant Panchami)",
+    "category": "Holiday",
+    "details": "Campus Saraswati Puja observance and institutional holiday."
+  },
+  {
+    "id": "CAL-10",
+    "month": "February 2027",
+    "dateRange": "18 Feb – 20 Feb 2027",
+    "title": "Annual College Sports Week",
+    "category": "Institutional",
+    "details": "Inter-departmental athletics, cricket, volleyball, and track events at D.N. Singha Stadium & Campus Ground."
+  },
+  {
+    "id": "CAL-11",
+    "month": "February 2027",
+    "dateRange": "28 Feb 2027",
+    "title": "National Science Day & Model Exhibition",
+    "category": "Academic",
+    "details": "Technical prototype exhibition hosted by Science & Humanities and Central Workshop."
+  },
+  {
+    "id": "CAL-12",
+    "month": "March 2027",
+    "dateRange": "15 Mar – 18 Mar 2027",
+    "title": "First Internal Sessional Assessment",
+    "category": "Examination",
+    "details": "Mandatory internal class tests contributing toward the 30-mark sessional evaluation."
+  },
+  {
+    "id": "CAL-13",
+    "month": "March 2027",
+    "dateRange": "22 Mar 2027",
+    "title": "Dol Jatra / Holi Festival",
+    "category": "Holiday",
+    "details": "Assam State Gazetted Holiday for Dol Jatra / Holi."
+  },
+  {
+    "id": "CAL-14",
+    "month": "March 2027",
+    "dateRange": "26 Mar 2027",
+    "title": "Good Friday",
+    "category": "Holiday",
+    "details": "Gazetted Public Holiday."
+  },
+  {
+    "id": "CAL-15",
+    "month": "April 2027",
+    "dateRange": "14 Apr – 16 Apr 2027",
+    "title": "Bohag Bihu (Rongali Bihu)",
+    "category": "Holiday",
+    "details": "Assam State Gazetted Holidays for Garu Bihu, Manuh Bihu, and Gosain Bihu."
+  },
+  {
+    "id": "CAL-16",
+    "month": "April 2027",
+    "dateRange": "26 Apr – 30 Apr 2027",
+    "title": "SCTE Even Semester Exam Form Fill-Up Window",
+    "category": "Examination",
+    "details": "Online SCTE examination registration and fee clearance via the Examination Branch (75% attendance mandatory)."
+  },
+  {
+    "id": "CAL-17",
+    "month": "May 2027",
+    "dateRange": "01 May 2027",
+    "title": "May Day (International Workers Day)",
+    "category": "Holiday",
+    "details": "State Gazetted Holiday."
+  },
+  {
+    "id": "CAL-18",
+    "month": "May – June 2027",
+    "dateRange": "20 May – 04 Jun 2027",
+    "title": "SCTE Even Semester Final Examinations",
+    "category": "Examination",
+    "details": "End-semester theory and external practical viva-voce examinations for 2nd, 4th, and 6th semesters."
+  },
+  {
+    "id": "CAL-19",
+    "month": "June 2027",
+    "dateRange": "05 Jun 2027",
+    "title": "World Environment Day Plantation Drive",
+    "category": "Institutional",
+    "details": "Annual eco-cell tree plantation across the 30-Bigha East Goalpara campus."
+  },
+  {
+    "id": "CAL-20",
+    "month": "June – July 2027",
+    "dateRange": "15 Jun – 14 Jul 2027",
+    "title": "Mandatory 4-Week Summer Industrial Internship",
+    "category": "Academic",
+    "details": "SCTE mandated summer vocational training in PSUs, PWD, APDCL, or industrial plants for 4th semester pass-outs."
+  }
+]

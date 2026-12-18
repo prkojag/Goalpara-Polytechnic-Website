@@ -1,0 +1,8 @@
+{
+  "name": "Remix Goalpara Polytechnic",
+  "description": "GIGW 3.0 and WCAG 2.1 AA compliant web portal for Goalpara Polytechnic, Goalpara, Assam (affiliated to SCTE Assam, approved by AICTE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

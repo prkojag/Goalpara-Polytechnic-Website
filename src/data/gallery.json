@@ -1,0 +1,65 @@
+[
+  {
+    "id": "GAL-01",
+    "title": "Goalpara Polytechnic 30-Bigha East Goalpara Campus",
+    "category": "Campus",
+    "dateLabel": "Mornai Road · East Goalpara",
+    "image": "/assets/parent/campus-building.webp",
+    "alt": "Main campus building and grounds of Goalpara Polytechnic in East Goalpara, Assam",
+    "caption": "30-Bigha (9.17-Acre) campus at Mornai Road, Beltola Chariali (Opposite D.N. Singha Stadium), P.O. Baladmari, East Goalpara – 783121."
+  },
+  {
+    "id": "GAL-02",
+    "title": "World Environment Day: 30-Bigha Green Campus Plantation Drive",
+    "category": "Events",
+    "dateLabel": "05-Jun-2025 · Eco-Cell",
+    "image": "/assets/parent/env-day-plantation.webp",
+    "alt": "Principal Mr. Ananta Kumar Nath, faculty, and students planting saplings during World Environment Day on Goalpara Polytechnic campus",
+    "caption": "Mass tree plantation drive planting 250+ native saplings across the 30-Bigha Mornai Road campus under the Swachhata & Eco-Cell initiative."
+  },
+  {
+    "id": "GAL-03",
+    "title": "Civil Engineering Concrete, Soil & Surveying Laboratories",
+    "category": "Laboratories",
+    "dateLabel": "Block A · Ground Floor",
+    "image": "/src/assets/images/civil_eng_lab_1797532661977.jpg",
+    "alt": "Civil engineering laboratory equipped with 2000 kN compression testing machine and total station surveying gear",
+    "caption": "Practical testing in Advanced Surveying (Total Stations), 2000 kN Concrete Compression Testing, Soil Mechanics, and Hydraulics."
+  },
+  {
+    "id": "GAL-04",
+    "title": "Central Engineering Workshop & Mechanical Machine Shop",
+    "category": "Laboratories",
+    "dateLabel": "Central Workshop · 5 Trade Bays",
+    "image": "/src/assets/images/mechanical_workshop_1797532665209.jpg",
+    "alt": "Mechanical engineering machine shop showing heavy-duty centre lathes, shaping machines, and marked safety bays",
+    "caption": "Five dedicated trade shops (Fitting, Carpentry, Welding, Sheet Metal/Smithy, and Machine Shop) supporting all engineering branches."
+  },
+  {
+    "id": "GAL-05",
+    "title": "Electrical Machines, Switchgear & Power Control Lab",
+    "category": "Laboratories",
+    "dateLabel": "Block A · Second Floor",
+    "image": "/src/assets/images/electrical_eng_lab_1797532663027.jpg",
+    "alt": "Electrical machines laboratory with AC/DC motor-generator test benches and IDMT relay protection panels",
+    "caption": "AC/DC Rotating Machines, Kelvin/Wheatstone Measurements, Power Electronics, and IDMT Switchgear Relay Protection stations."
+  },
+  {
+    "id": "GAL-06",
+    "title": "National Science Day & Engineering Model Exhibition",
+    "category": "Events",
+    "dateLabel": "28-Feb-2025 · Central Workshop Bay",
+    "image": "/src/assets/images/campus_seminar_event_1797532663910.jpg",
+    "alt": "Diploma students presenting working engineering models to faculty evaluators during National Science Day exhibition",
+    "caption": "Annual technical model exhibition showcasing working student prototypes in hydraulic jacks, solar tracking arrays, and structural bridge models."
+  },
+  {
+    "id": "GAL-07",
+    "title": "Annual College Sports Week & Electoral Literacy Camp",
+    "category": "Events",
+    "dateLabel": "Jan–Feb 2026 · D.N. Singha Stadium & Block A",
+    "image": "/src/assets/images/campus_hero_goalpara_1797532662784.jpg",
+    "alt": "Goalpara Polytechnic academic complex and courtyard adjacent to D.N. Singha Stadium",
+    "caption": "Campus Electoral Literacy Camp (25-Jan-2026) in Block A Auditorium and Annual College Sports Week (10–14 Feb 2026) at adjacent D.N. Singha Stadium."
+  }
+]
